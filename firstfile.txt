@@ -1,0 +1,2 @@
+print("add",a+b)
+print("sub",a-b)
